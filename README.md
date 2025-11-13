@@ -1,4 +1,6 @@
 
 # RYG24060B Display
 
-AC charger display. Suggested for use with FreeRTOS and U8g2 library.
+AC charger display. 
+FreeRTOS, SPI, U8g2 library.
+Tested MCU STM32F103C6T6
